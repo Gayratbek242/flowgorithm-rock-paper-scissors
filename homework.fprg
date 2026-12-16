@@ -4,9 +4,9 @@
         <attribute name="name" value="homework"/>
         <attribute name="authors" value="Saidov-Gayratbek"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-14 10:46:43 "/>
+        <attribute name="saved" value="2026-12-16 10:08:48 "/>
         <attribute name="created" value="U2FpZG92LUdheXJhdGJlaztQQy0xMjsyMDI2LTEyLTE0OyIxMDowMTo0NSAiOzMwNTY="/>
-        <attribute name="edited" value="U2FpZG92LUdheXJhdGJlaztQQy0xMjsyMDI2LTEyLTE0OyIxMDo0Njo0MyAiOzI7MzE3Mg=="/>
+        <attribute name="edited" value="U2FpZG92LUdheXJhdGJlaztQQy0xMjsyMDI2LTEyLTE2OyIxMDowODo0OCAiOzM7MzE3OA=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -14,7 +14,27 @@
             <declare name="move1" type="Integer" array="False" size=""/>
             <declare name="move2" type="Integer" array="False" size=""/>
             <input variable="move1"/>
+            <if expression="move1 &lt; 1 or move1 &gt; 3">
+                <then>
+                    <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; 1, 2 &#1080;&#1083;&#1080; 3&quot;" newline="True"/>
+                    <input variable="move1"/>
+                </then>
+                <else/>
+            </if>
             <input variable="move2"/>
+            <if expression="move2 &lt; 1 or move2 &gt; 3">
+                <then>
+                    <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; 1, 2 &#1080;&#1083;&#1080; 3&quot;" newline="True"/>
+                    <input variable="move2"/>
+                </then>
+                <else/>
+            </if>
+            <declare name="wins1" type="Integer" array="False" size=""/>
+            <declare name="wins2" type="Integer" array="False" size=""/>
+            <assign variable="wins1" expression="0"/>
+            <assign variable="wins2" expression="0"/>
+            <assign variable="wins1" expression="wins1 + 1"/>
+            <assign variable="wins2" expression="wins2 + 1"/>
             <if expression="move1 == move2">
                 <then>
                     <output expression="&quot;&#1056;&#1072;&#1091;&#1085;&#1076;-1: &#1053;&#1080;&#1095;&#1100;&#1103;&quot;" newline="True"/>
